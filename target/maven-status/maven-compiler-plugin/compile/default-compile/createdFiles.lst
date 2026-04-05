@@ -1,0 +1,5 @@
+com\example\weather\App.class
+com\example\weather\WeatherData.class
+com\example\weather\WeatherFormatter.class
+com\example\weather\App$1.class
+com\example\weather\WeatherClient.class
